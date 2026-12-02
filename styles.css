@@ -2831,15 +2831,15 @@ nav a,.nav-dropdown-trigger{font-size:16px!important}
 }
 
 /* Product-mode capability cards follow the concise four-block resume structure. */
-html[data-track="pm"] .skills-grid h3{padding-left:16px}
+html[data-track="pm"] .skills-grid h3{padding-left:18px}
 html[data-track="pm"] .skills-grid>div{min-height:100%}
 
 /* Capability cards: compact type, double line rhythm, frame hugging the text. */
 .skills-grid h3{font-size:17px!important}
 .skills-grid>div{padding:0 12px 8px!important}
 .skills-grid h3{
-  margin:0 -12px 4px!important;
-  padding:6px 12px!important;
+  margin:0 -14px 5px!important;
+  padding:10px 14px!important;
   line-height:1.5!important;
 }
 .skill-list{gap:5px}

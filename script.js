@@ -44,7 +44,7 @@ const TRACK_CONTENT = {
     xhsDescription: '独立完成 2 款小红书小工具的需求拆解、交互设计与开发上线，分别超3000+与1900+人使用，获得真实用户使用验证。',
     contact: '求职方向：AI 产品经理。欢迎通过邮件联系。',
     footer: 'Leila · AI 产品作品集',
-    resumeHref: './assets/resume-ai-product-manager.pdf?v=20261202-02',
+    resumeHref: './assets/resume-ai-product-manager.pdf?v=20261202-03',
     resumeDownload: '汤嘉懿-AI产品经理-中国海洋大学985-27届硕.pdf'
   },
   pm: {
@@ -93,7 +93,7 @@ const TRACK_CONTENT = {
     xhsDescription: '独立完成 2 款小红书互动产品的用户需求拆解、产品方案、交互流程、前端页面实现与开发上线，分别获3700+与1900+人使用，获得真实用户使用验证。',
     contact: '求职方向：产品经理。欢迎通过邮件联系。',
     footer: 'Leila · 产品经理作品集',
-    resumeHref: './assets/resume-product-manager.pdf?v=20261202-02',
+    resumeHref: './assets/resume-product-manager.pdf?v=20261202-03',
     resumeDownload: '汤嘉懿-产品经理-中国海洋大学985-27届硕.pdf'
   }
 };
