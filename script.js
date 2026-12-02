@@ -1,6 +1,6 @@
 const TRACK_CONTENT = {
   ai: {
-    title: 'Leila·AI 产品作品集',
+    title: 'Leila·求职个人主页',
     description: 'Leila 的 AI 产品作品集：To C AI 产品实习、直播间 AI 总结、Agent 与 LLM 评测，以及两个已上线的小红书小工具。',
     heroProof: ['To C AI产品实习', 'AI总结覆盖约6000名用户', '单款3000+人使用'],
     profileInternship: ['AI产品实习', 'Prompt策略·配置机制·反馈闭环'],
@@ -44,11 +44,11 @@ const TRACK_CONTENT = {
     xhsDescription: '独立完成 2 款小红书小工具的需求拆解、交互设计与开发上线，分别超3000+与1900+人使用，获得真实用户使用验证。',
     contact: '求职方向：AI 产品经理。欢迎通过邮件联系。',
     footer: 'Leila · AI 产品作品集',
-    resumeHref: './assets/resume-ai-product-manager.pdf?v=20261202-03',
+    resumeHref: './assets/resume-ai-product-manager.pdf?v=20261202-04',
     resumeDownload: '汤嘉懿-AI产品经理-中国海洋大学985-27届硕.pdf'
   },
   pm: {
-    title: 'Leila·产品经理作品集',
+    title: 'Leila·求职个人主页',
     description: 'Leila 的产品经理作品集：To C 产品实习、用户体验流程与跨系统规则设计，以及两个已上线的互动产品。',
     heroProof: ['To C 产品实习', 'AI Coding 快速原型', '2款小红书互动产品上线·单款3700+人使用'],
     profileInternship: ['产品实习', '售后能力·用户触达·AI总结'],
@@ -93,7 +93,7 @@ const TRACK_CONTENT = {
     xhsDescription: '独立完成 2 款小红书互动产品的用户需求拆解、产品方案、交互流程、前端页面实现与开发上线，分别获3700+与1900+人使用，获得真实用户使用验证。',
     contact: '求职方向：产品经理。欢迎通过邮件联系。',
     footer: 'Leila · 产品经理作品集',
-    resumeHref: './assets/resume-product-manager.pdf?v=20261202-03',
+    resumeHref: './assets/resume-product-manager.pdf?v=20261202-04',
     resumeDownload: '汤嘉懿-产品经理-中国海洋大学985-27届硕.pdf'
   }
 };
