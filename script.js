@@ -8,7 +8,7 @@ const TRACK_CONTENT = {
     about: '具备 To C AI 产品实习与从 0 到 1 的 AI 产品实践经历：参与直播间发言 AI 总结的 Prompt 策略、配置机制与人工反馈闭环，覆盖约 6000 名用户；独立完成译文审校 Agent、LLM 可靠性评测和两款小红书小工具。熟练使用 Codex 进行 <span class="nowrap-token">AI Coding</span>，能够将模型能力、业务规则与人工复核机制转化为可运行原型。',
     direction: '<strong class="direction-label">职业方向</strong>希望继续从事 AI 产品相关工作，在真实业务场景中设计可控、可验证、可落地的 AI 产品方案。',
     experienceRole: 'AI产品经理实习生',
-    experienceSummary: '围绕直播间 AI 总结、学分商城售后与站内分层触达，参与从业务问题拆解、Prompt 与规则设计到交互原型验证的完整产品工作。',
+    experienceSummary: '围绕直播间AI应用与用户洞察场景，参与AI总结方案、Prompt策略及结构化输出设计，推动大模型能力融入业务流程，提升用户需求洞察与运营效率。',
     experienceOrder: ['ai-summary', 'aftersales', 'engagement'],
     projectOrder: ['agent', 'eval', 'xhs', 'literature'],
     skillOrder: ['ai', 'prototype', 'product', 'data'],
@@ -44,7 +44,7 @@ const TRACK_CONTENT = {
     xhsDescription: '独立完成 2 款小红书小工具的需求拆解、交互设计与开发上线，分别超3000+与1900+人使用，获得真实用户使用验证。',
     contact: '求职方向：AI 产品经理。欢迎通过邮件联系。',
     footer: 'Leila · AI 产品作品集',
-    resumeHref: './assets/resume-ai-product-manager.pdf?v=20261202-01',
+    resumeHref: './assets/resume-ai-product-manager.pdf?v=20261202-02',
     resumeDownload: '汤嘉懿-AI产品经理-中国海洋大学985-27届硕.pdf'
   },
   pm: {
@@ -56,7 +56,7 @@ const TRACK_CONTENT = {
     about: '具备 To C 产品实习与从 0 到 1 产品上线经验，围绕学分商城售后、APP 站内触达和直播间 AI 总结参与需求拆解与方案设计；能够梳理用户路径、跨系统状态与异常规则，并通过交互原型验证方案。独立完成两款小红书互动产品上线，分别获得3700+、1900+人使用，熟练使用 Codex 进行 <span class="nowrap-token">AI Coding</span>，兼具产品策划、用户体验设计与快速原型能力。',
     direction: '<strong class="direction-label">职业方向</strong>希望继续从事产品经理相关工作，将复杂业务流程转化为清晰、可落地的产品方案。',
     experienceRole: '产品经理实习生',
-    experienceSummary: '围绕学分商城售后、APP 站内触达与直播间 AI 总结，参与用户路径梳理、业务规则设计、数据分析和交互原型验证。',
+    experienceSummary: '围绕商城售后与APP学习转化场景，参与复杂业务流程梳理、用户行为分析及交互方案设计，推动业务问题转化为可落地的产品方案。',
     experienceOrder: ['aftersales', 'engagement', 'ai-summary'],
     projectOrder: ['xhs', 'agent', 'eval', 'literature'],
     skillOrder: ['product', 'prototype', 'data', 'ai'],
@@ -75,7 +75,7 @@ const TRACK_CONTENT = {
         '原型工具：Figma（基础）；熟练使用 Codex 辅助 Vibe Coding',
         '前端实现：使用 HTML / CSS / JavaScript 搭建 Web 交互原型',
         '工作流开发：梳理运行逻辑、模型 API 接入与前后端联调',
-        '产品部署：完成 GitHub Pages、Render 与小红书小工具上线'
+        '产品部署：完成 GitHub Pages、Render 与小红书互动产品上线'
       ]
     },
     dataSkill: {
@@ -84,7 +84,7 @@ const TRACK_CONTENT = {
         '数据处理：Excel、SQL；统计分析与可视化呈现',
         '分析验证：用户分层、漏斗分析、评测拆分与指标口径核对',
         '英语能力：TEM-8、CET-6 604 分、国际人才英语高级证书',
-        '竞赛荣誉：英语辩论赛省冠军、国家级三等奖；英语竞赛国家级三等奖；全国口译大赛全国决赛优秀奖'
+        '竞赛荣誉：全国大学生英语辩论赛安徽省冠军、国家级三等奖；全国大学生英语竞赛国家级三等奖；全国口译大赛全国决赛优秀奖；南京国际辩论迷你赛公开组最佳辩手'
       ]
     },
     xhsTitle: '小红书互动产品策划与开发上线',
@@ -93,7 +93,7 @@ const TRACK_CONTENT = {
     xhsDescription: '独立完成 2 款小红书互动产品的用户需求拆解、产品方案、交互流程、前端页面实现与开发上线，分别获3700+与1900+人使用，获得真实用户使用验证。',
     contact: '求职方向：产品经理。欢迎通过邮件联系。',
     footer: 'Leila · 产品经理作品集',
-    resumeHref: './assets/resume-product-manager.pdf?v=20261202-01',
+    resumeHref: './assets/resume-product-manager.pdf?v=20261202-02',
     resumeDownload: '汤嘉懿-产品经理-中国海洋大学985-27届硕.pdf'
   }
 };

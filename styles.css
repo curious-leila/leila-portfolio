@@ -2831,19 +2831,19 @@ nav a,.nav-dropdown-trigger{font-size:16px!important}
 }
 
 /* Product-mode capability cards follow the concise four-block resume structure. */
-html[data-track="pm"] .skills-grid h3{padding-left:22px}
+html[data-track="pm"] .skills-grid h3{padding-left:16px}
 html[data-track="pm"] .skills-grid>div{min-height:100%}
 
-/* Capability cards: two-pixel type reduction and a more even four-block rhythm. */
+/* Capability cards: compact type, double line rhythm, frame hugging the text. */
 .skills-grid h3{font-size:17px!important}
-.skills-grid>div{padding:0 18px 14px!important}
+.skills-grid>div{padding:0 12px 8px!important}
 .skills-grid h3{
-  margin:0 -18px 8px!important;
-  padding:10px 16px!important;
+  margin:0 -12px 4px!important;
+  padding:6px 12px!important;
   line-height:1.5!important;
 }
-.skill-list{gap:3px}
-.skills-grid li{padding-left:17px;font-size:15px!important;line-height:1.7}
+.skill-list{gap:5px}
+.skills-grid li{padding-left:12px;font-size:14px!important;line-height:2}
 .skills-grid li::before{left:0;width:6px;height:6px}
 @media(min-width:761px){
   .skills-grid{grid-auto-rows:1fr;align-items:stretch}
@@ -2851,5 +2851,8 @@ html[data-track="pm"] .skills-grid>div{min-height:100%}
 }
 @media(max-width:600px){
   .skills-grid h3{font-size:15px!important}
-  .skills-grid li{font-size:14px!important}
+  .skills-grid li{font-size:13px!important;line-height:2}
 }
+
+/* Internship one-liner: keep the colored wash close to its copy. */
+#experience-summary{padding:10px 16px!important}
