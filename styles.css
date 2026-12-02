@@ -2800,3 +2800,56 @@ nav a,.nav-dropdown-trigger{font-size:16px!important}
   box-shadow:inset 0 2px 3px #fff,inset 1px 0 2px rgba(255,255,255,.9),inset 0 -2px 3px rgba(255,255,255,.85),inset -2px -3px 6px rgba(75,147,181,.2),0 6px 13px rgba(36,87,113,.26),0 1px 2px rgba(36,87,113,.12);
   transform:none;
 }
+
+/* Internship work is shared by both direct-entry tracks; only its reading order changes. */
+.experience-modules{
+  display:grid;
+  gap:0;
+}
+.experience-module{
+  min-width:0;
+}
+.experience-module+.experience-module{
+  padding-top:0;
+  border-top:0;
+}
+.experience-module h5{
+  margin:0;
+  color:var(--body);
+  font-size:16px;
+  font-weight:800;
+  line-height:1.8;
+}
+.experience-module h5::before{
+  content:none;
+  display:none;
+}
+@media(max-width:760px){
+  .experience-modules{gap:0}
+  .experience-module+.experience-module{padding-top:0}
+  .experience-module h5{font-size:16px;margin-bottom:0}
+}
+
+/* Product-mode capability cards follow the concise four-block resume structure. */
+html[data-track="pm"] .skills-grid h3{padding-left:22px}
+html[data-track="pm"] .skills-grid>div{min-height:100%}
+
+/* Capability cards: two-pixel type reduction and a more even four-block rhythm. */
+.skills-grid h3{font-size:17px!important}
+.skills-grid>div{padding:0 18px 14px!important}
+.skills-grid h3{
+  margin:0 -18px 8px!important;
+  padding:10px 16px!important;
+  line-height:1.5!important;
+}
+.skill-list{gap:3px}
+.skills-grid li{padding-left:17px;font-size:15px!important;line-height:1.7}
+.skills-grid li::before{left:0;width:6px;height:6px}
+@media(min-width:761px){
+  .skills-grid{grid-auto-rows:1fr;align-items:stretch}
+  .skills-grid>div{height:100%}
+}
+@media(max-width:600px){
+  .skills-grid h3{font-size:15px!important}
+  .skills-grid li{font-size:14px!important}
+}

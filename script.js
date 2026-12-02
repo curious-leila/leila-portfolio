@@ -1,3 +1,193 @@
+const TRACK_CONTENT = {
+  ai: {
+    title: 'Leila·AI 产品作品集',
+    description: 'Leila 的 AI 产品作品集：To C AI 产品实习、直播间 AI 总结、Agent 与 LLM 评测，以及两个已上线的小红书小工具。',
+    heroProof: ['To C AI产品实习', 'AI总结覆盖约6000名用户', '单款3000+人使用'],
+    profileInternship: ['AI产品实习', 'Prompt策略·配置机制·反馈闭环'],
+    profilePractice: ['AI产品实践', 'Agent·LLM评测·AI Coding'],
+    about: '具备 To C AI 产品实习与从 0 到 1 的 AI 产品实践经历：参与直播间发言 AI 总结的 Prompt 策略、配置机制与人工反馈闭环，覆盖约 6000 名用户；独立完成译文审校 Agent、LLM 可靠性评测和两款小红书小工具。熟练使用 Codex 进行 <span class="nowrap-token">AI Coding</span>，能够将模型能力、业务规则与人工复核机制转化为可运行原型。',
+    direction: '<strong class="direction-label">职业方向</strong>希望继续从事 AI 产品相关工作，在真实业务场景中设计可控、可验证、可落地的 AI 产品方案。',
+    experienceRole: 'AI产品经理实习生',
+    experienceSummary: '围绕直播间 AI 总结、学分商城售后与站内分层触达，参与从业务问题拆解、Prompt 与规则设计到交互原型验证的完整产品工作。',
+    experienceOrder: ['ai-summary', 'aftersales', 'engagement'],
+    projectOrder: ['agent', 'eval', 'xhs', 'literature'],
+    skillOrder: ['ai', 'prototype', 'product', 'data'],
+    productSkill: {
+      title: '产品设计与验证',
+      items: [
+        '从真实场景拆解需求，输出 PRD、功能定义与流程方案',
+        '梳理页面信息、输入字段、交互规则与异常处理',
+        '通过用户分层与学习漏斗分析识别需求差异和路径断点，制定分层触达与路径优化方案',
+        '通过评测数据和运行案例验证方案，明确能力边界与后续指标'
+      ]
+    },
+    prototypeSkill: {
+      title: 'AI Coding 与快速原型',
+      items: [
+        '使用 Codex 辅助完成 HTML / CSS / JavaScript Web 交互原型',
+        '实现工作流逻辑与模型 API 接入，完成前后端联调与案例回放',
+        '完成 GitHub Pages / Render / 小红书小工具部署，将原型转化为可公开体验的产品'
+      ]
+    },
+    dataSkill: {
+      title: '数据分析与语言能力',
+      items: [
+        '数据处理：Excel、SQL；统计分析与可视化呈现',
+        '评测分析：按质量维度与风险等级拆分结果，核对指标与统计口径',
+        '语言能力：中英文文本分析、术语核查；TEM-8、CET-6 604 分',
+        '英语竞赛：全国大学生英语竞赛国家级三等奖；“外研社·国才杯”辩论赛省冠军、华东赛二等奖、国家级三等奖；全国口译大赛全国决赛优秀奖'
+      ]
+    },
+    xhsTitle: '小红书小工具上线与用户验证',
+    xhsTag: 'AI Coding 产品实践',
+    xhsRole: '产品设计与开发',
+    xhsDescription: '独立完成 2 款小红书小工具的需求拆解、交互设计与开发上线，分别超3000+与1900+人使用，获得真实用户使用验证。',
+    contact: '求职方向：AI 产品经理。欢迎通过邮件联系。',
+    footer: 'Leila · AI 产品作品集',
+    resumeHref: './assets/resume-ai-product-manager.pdf?v=20261202-01',
+    resumeDownload: '汤嘉懿-AI产品经理-中国海洋大学985-27届硕.pdf'
+  },
+  pm: {
+    title: 'Leila·产品经理作品集',
+    description: 'Leila 的产品经理作品集：To C 产品实习、用户体验流程与跨系统规则设计，以及两个已上线的互动产品。',
+    heroProof: ['To C 产品实习', 'AI Coding 快速原型', '2款小红书互动产品上线·单款3700+人使用'],
+    profileInternship: ['产品实习', '售后能力·用户触达·AI总结'],
+    profilePractice: ['产品实践', '小红书互动产品·Agent·评测看板'],
+    about: '具备 To C 产品实习与从 0 到 1 产品上线经验，围绕学分商城售后、APP 站内触达和直播间 AI 总结参与需求拆解与方案设计；能够梳理用户路径、跨系统状态与异常规则，并通过交互原型验证方案。独立完成两款小红书互动产品上线，分别获得3700+、1900+人使用，熟练使用 Codex 进行 <span class="nowrap-token">AI Coding</span>，兼具产品策划、用户体验设计与快速原型能力。',
+    direction: '<strong class="direction-label">职业方向</strong>希望继续从事产品经理相关工作，将复杂业务流程转化为清晰、可落地的产品方案。',
+    experienceRole: '产品经理实习生',
+    experienceSummary: '围绕学分商城售后、APP 站内触达与直播间 AI 总结，参与用户路径梳理、业务规则设计、数据分析和交互原型验证。',
+    experienceOrder: ['aftersales', 'engagement', 'ai-summary'],
+    projectOrder: ['xhs', 'agent', 'eval', 'literature'],
+    skillOrder: ['product', 'prototype', 'data', 'ai'],
+    productSkill: {
+      title: '产品设计与推进',
+      items: [
+        '需求分析：开展用户调研与业务场景拆解，输出 PRD 和功能方案',
+        '流程设计：梳理业务流程、信息架构、跨系统状态映射与异常规则',
+        '原型验证：明确页面结构、交互规则和状态权限，验证核心路径',
+        '协作推进：对接业务老师、UI、前后端与测试，跟踪优先级、负责人和实施状态'
+      ]
+    },
+    prototypeSkill: {
+      title: '原型与开发',
+      items: [
+        '原型工具：Figma（基础）；熟练使用 Codex 辅助 Vibe Coding',
+        '前端实现：使用 HTML / CSS / JavaScript 搭建 Web 交互原型',
+        '工作流开发：梳理运行逻辑、模型 API 接入与前后端联调',
+        '产品部署：完成 GitHub Pages、Render 与小红书小工具上线'
+      ]
+    },
+    dataSkill: {
+      title: '数据分析与语言能力',
+      items: [
+        '数据处理：Excel、SQL；统计分析与可视化呈现',
+        '分析验证：用户分层、漏斗分析、评测拆分与指标口径核对',
+        '英语能力：TEM-8、CET-6 604 分、国际人才英语高级证书',
+        '竞赛荣誉：英语辩论赛省冠军、国家级三等奖；英语竞赛国家级三等奖；全国口译大赛全国决赛优秀奖'
+      ]
+    },
+    xhsTitle: '小红书互动产品策划与开发上线',
+    xhsTag: '产品实践',
+    xhsRole: '产品策划与开发',
+    xhsDescription: '独立完成 2 款小红书互动产品的用户需求拆解、产品方案、交互流程、前端页面实现与开发上线，分别获3700+与1900+人使用，获得真实用户使用验证。',
+    contact: '求职方向：产品经理。欢迎通过邮件联系。',
+    footer: 'Leila · 产品经理作品集',
+    resumeHref: './assets/resume-product-manager.pdf?v=20261202-01',
+    resumeDownload: '汤嘉懿-产品经理-中国海洋大学985-27届硕.pdf'
+  }
+};
+
+function getPortfolioTrack() {
+  const requested = new URLSearchParams(window.location.search).get('track')?.toLowerCase();
+  return ['pm', 'product', 'traditional'].includes(requested) ? 'pm' : 'ai';
+}
+
+function setText(id, value) {
+  const element = document.getElementById(id);
+  if (element) element.textContent = value;
+}
+
+function reorderChildren(containerId, dataAttribute, order) {
+  const container = document.getElementById(containerId);
+  if (!container) return;
+  const children = [...container.children];
+  order.forEach((key) => {
+    const child = children.find((item) => item.dataset[dataAttribute] === key);
+    if (child) container.appendChild(child);
+  });
+}
+
+function applyPortfolioTrack() {
+  const track = getPortfolioTrack();
+  const content = TRACK_CONTENT[track];
+  document.documentElement.dataset.track = track;
+  document.body.dataset.track = track;
+  document.title = content.title;
+
+  const description = document.getElementById('page-description');
+  if (description) description.setAttribute('content', content.description);
+
+  ['primary', 'secondary', 'tertiary'].forEach((key, index) => {
+    setText(`hero-proof-${key}`, content.heroProof[index]);
+  });
+  setText('profile-internship-title', content.profileInternship[0]);
+  setText('profile-internship-copy', content.profileInternship[1]);
+  setText('profile-practice-title', content.profilePractice[0]);
+  setText('profile-practice-copy', content.profilePractice[1]);
+
+  const about = document.getElementById('about-copy');
+  if (about) about.innerHTML = content.about;
+  const direction = document.getElementById('direction-copy');
+  if (direction) direction.innerHTML = content.direction;
+
+  setText('experience-role', content.experienceRole);
+  setText('experience-summary', content.experienceSummary);
+  reorderChildren('experience-modules', 'experience', content.experienceOrder);
+  reorderChildren('portfolio-projects', 'project', content.projectOrder);
+  reorderChildren('skills-grid', 'skill', content.skillOrder);
+
+  document.querySelectorAll('#experience-modules > .experience-module').forEach((module, index) => {
+    const heading = module.querySelector('h5');
+    if (!heading) return;
+    const labels = ['项目一', '项目二', '项目三'];
+    heading.textContent = `${labels[index] || `项目${index + 1}`} ${heading.dataset.title || ''}`.trim();
+  });
+
+  [
+    ['product', content.productSkill],
+    ['prototype', content.prototypeSkill],
+    ['data', content.dataSkill]
+  ].forEach(([key, skillContent]) => {
+    const skill = document.querySelector(`[data-skill="${key}"]`);
+    if (!skill || !skillContent) return;
+    const heading = skill.querySelector('h3');
+    const list = skill.querySelector('.skill-list');
+    if (heading) heading.textContent = skillContent.title;
+    if (list) list.innerHTML = skillContent.items.map((item) => `<li>${item}</li>`).join('');
+  });
+
+  document.querySelectorAll('#portfolio-projects > .project').forEach((project, index) => {
+    const number = project.querySelector('.project-number');
+    if (number) number.textContent = String(index + 1).padStart(2, '0');
+  });
+
+  setText('project-xhs', content.xhsTitle);
+  setText('xhs-project-tag', content.xhsTag);
+  setText('xhs-project-role', content.xhsRole);
+  const xhsDescription = document.querySelector('.xhs-project .project-description');
+  if (xhsDescription) xhsDescription.textContent = content.xhsDescription;
+  setText('contact-copy', content.contact);
+  setText('site-footer', content.footer);
+
+  document.querySelectorAll('a.js-resume').forEach((link) => {
+    link.href = content.resumeHref;
+    link.download = content.resumeDownload;
+  });
+}
+
+applyPortfolioTrack();
+
 const copyButton = document.getElementById('copy-email');
 const copyStatus = document.getElementById('copy-status');
 const email = 'tjy18726041937@163.com';
