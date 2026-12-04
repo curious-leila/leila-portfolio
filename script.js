@@ -2,40 +2,41 @@ const TRACK_CONTENT = {
   ai: {
     title: 'Leila·求职个人主页',
     description: 'Leila 的 AI 产品作品集：To C AI 产品实习、直播间 AI 总结、Agent 与 LLM 评测，以及两个已上线的小红书小工具。',
-    heroProof: ['To C AI产品实习', '英语专业第1·TEM-8', '2款小红书互动产品上线·单款3700+人使用'],
+    heroProof: ['To C AI产品实习', 'AI Coding快速原型', '2款小红书互动产品上线·单款3700+人使用'],
     profileInternship: ['AI产品实习', 'To C 直播间AI总结·商城售后能力接入·用户分层触达'],
-    profilePractice: ['AI产品实践', 'Agent·LLM评测·AI Coding'],
+    profilePractice: ['AI产品实践', 'Agent·AI Coding·LLM评测'],
     about: '具备 To C AI产品实习与从 0 到 1 产品上线经验，在工作场景深入使用AI；能够梳理用户路径、跨系统状态与异常规则，并通过交互原型验证方案。独立完成两款小红书互动产品上线，分别获得3700+、1900+人使用，熟练使用 Codex 进行 <span class="nowrap-token">AI Coding</span>，兼具产品策划、用户体验设计与快速原型能力。',
     direction: '<strong class="direction-label">职业方向</strong>希望继续从事 AI 产品相关工作，在真实业务场景中设计可控、可验证、可落地的 AI 产品方案。',
     experienceRole: 'AI产品经理实习生',
     experienceSummary: '围绕直播间AI应用与用户洞察场景，参与AI总结方案、Prompt策略及结构化输出设计，推动大模型能力融入业务流程，提升用户需求洞察与运营效率。',
     experienceOrder: ['ai-summary', 'aftersales', 'engagement'],
     projectOrder: ['agent', 'eval', 'xhs', 'literature'],
-    skillOrder: ['ai', 'prototype', 'product', 'data'],
+    skillOrder: ['product', 'prototype', 'data', 'ai'],
     productSkill: {
-      title: '产品设计与验证',
+      title: '产品设计与推进',
       items: [
-        '从真实场景拆解需求，输出 PRD、功能定义与流程方案',
-        '梳理页面信息、输入字段、交互规则与异常处理',
-        '通过用户分层与学习漏斗分析识别需求差异和路径断点，制定分层触达与路径优化方案',
-        '通过评测数据和运行案例验证方案，明确能力边界与后续指标'
+        '需求分析：开展用户调研与业务场景拆解，输出 PRD 和功能方案',
+        '流程设计：梳理业务流程、信息架构、跨系统状态映射与异常规则',
+        '原型验证：明确页面结构、交互规则和状态权限，验证核心路径',
+        '协作推进：对接业务老师、UI、前后端与测试，跟踪优先级、负责人和实施状态'
       ]
     },
     prototypeSkill: {
-      title: 'AI Coding 与快速原型',
+      title: '原型与开发',
       items: [
-        '使用 Codex 辅助完成 HTML / CSS / JavaScript Web 交互原型',
-        '实现工作流逻辑与模型 API 接入，完成前后端联调与案例回放',
-        '完成 GitHub Pages / Render / 小红书小工具部署，将原型转化为可公开体验的产品'
+        '原型工具：Figma（基础）；熟练使用 Codex 辅助 Vibe Coding',
+        '前端实现：使用 HTML / CSS / JavaScript 搭建 Web 交互原型',
+        '工作流开发：梳理运行逻辑、模型 API 接入与前后端联调',
+        '产品部署：完成 GitHub Pages、Render 与小红书互动产品上线'
       ]
     },
     dataSkill: {
       title: '数据分析与语言能力',
       items: [
         '数据处理：Excel、SQL；统计分析与可视化呈现',
-        '评测分析：按质量维度与风险等级拆分结果，核对指标与统计口径',
-        '语言能力：中英文文本分析、术语核查；TEM-8、CET-6 604 分',
-        '英语竞赛：全国大学生英语竞赛国家级三等奖；“外研社·国才杯”辩论赛省冠军、华东赛二等奖、国家级三等奖；全国口译大赛全国决赛优秀奖'
+        '分析验证：用户分层、漏斗分析、评测拆分与指标口径核对',
+        '英语能力：TEM-8、CET-6 604 分、国际人才英语高级证书',
+        '竞赛荣誉：全国大学生英语辩论赛安徽省冠军、国家级三等奖；全国大学生英语竞赛国家级三等奖；全国口译大赛全国决赛优秀奖；南京国际辩论迷你赛公开组最佳辩手'
       ]
     },
     xhsTitle: '小红书小工具上线与用户验证',
@@ -44,8 +45,8 @@ const TRACK_CONTENT = {
     xhsDescription: '独立完成 2 款小红书小工具的需求拆解、交互设计与开发上线，分别超3000+与1900+人使用，获得真实用户使用验证。',
     contact: '求职方向：AI 产品经理。欢迎通过邮件联系。',
     footer: 'Leila · AI 产品作品集',
-    resumeHref: './assets/resume-ai-product-manager.pdf?v=20261202-06',
-    resumeDownload: '汤嘉懿-AI产品经理-中国海洋大学985-27届硕.pdf'
+    resumeHref: './assets/AI产品-汤嘉懿-中国海洋大学985-27届硕.pdf?v=20261204-01',
+    resumeDownload: 'AI产品-汤嘉懿-中国海洋大学985-27届硕.pdf'
   },
   pm: {
     title: 'Leila·求职个人主页',
