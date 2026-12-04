@@ -2848,6 +2848,11 @@ html[data-track="pm"] .skills-grid>div{min-height:100%}
 @media(min-width:761px){
   .skills-grid{grid-auto-rows:auto;align-items:start}
   .skills-grid>div{height:auto}
+  html[data-track="ai"] .skills-grid{
+    grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);
+    align-items:stretch;
+  }
+  html[data-track="ai"] .skills-grid>div{height:100%}
 }
 @media(max-width:600px){
   .skills-grid h3{font-size:15px!important}
