@@ -5,7 +5,7 @@ const TRACK_CONTENT = {
     heroProof: ['To C AI产品实习', '英语专业第1·TEM-8', '2款小红书互动产品上线·单款3700+人使用'],
     profileInternship: ['AI产品实习', 'To C 直播间AI总结·商城售后能力接入·用户分层触达'],
     profilePractice: ['AI产品实践', 'Agent·LLM评测·AI Coding'],
-    about: '具备 To C AI 产品实习与从 0 到 1 的 AI 产品实践经历：参与直播间发言 AI 总结的 Prompt 策略、配置机制与人工反馈闭环，覆盖约 6000 名用户；独立完成译文审校 Agent、LLM 可靠性评测和两款小红书小工具。熟练使用 Codex 进行 <span class="nowrap-token">AI Coding</span>，能够将模型能力、业务规则与人工复核机制转化为可运行原型。',
+    about: '具备 To C AI产品实习与从 0 到 1 产品上线经验，在工作场景深入使用AI；能够梳理用户路径、跨系统状态与异常规则，并通过交互原型验证方案。独立完成两款小红书互动产品上线，分别获得3700+、1900+人使用，熟练使用 Codex 进行 <span class="nowrap-token">AI Coding</span>，兼具产品策划、用户体验设计与快速原型能力。',
     direction: '<strong class="direction-label">职业方向</strong>希望继续从事 AI 产品相关工作，在真实业务场景中设计可控、可验证、可落地的 AI 产品方案。',
     experienceRole: 'AI产品经理实习生',
     experienceSummary: '围绕直播间AI应用与用户洞察场景，参与AI总结方案、Prompt策略及结构化输出设计，推动大模型能力融入业务流程，提升用户需求洞察与运营效率。',
