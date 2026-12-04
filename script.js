@@ -2,8 +2,8 @@ const TRACK_CONTENT = {
   ai: {
     title: 'Leila·求职个人主页',
     description: 'Leila 的 AI 产品作品集：To C AI 产品实习、直播间 AI 总结、Agent 与 LLM 评测，以及两个已上线的小红书小工具。',
-    heroProof: ['To C AI产品实习', 'AI总结覆盖约6000名用户', '单款3000+人使用'],
-    profileInternship: ['AI产品实习', 'Prompt策略·配置机制·反馈闭环'],
+    heroProof: ['To C AI产品实习', '英语专业第1·TEM-8', '2款小红书互动产品上线·单款3700+人使用'],
+    profileInternship: ['AI产品实习', 'To C 直播间AI总结·商城售后能力接入·用户分层触达'],
     profilePractice: ['AI产品实践', 'Agent·LLM评测·AI Coding'],
     about: '具备 To C AI 产品实习与从 0 到 1 的 AI 产品实践经历：参与直播间发言 AI 总结的 Prompt 策略、配置机制与人工反馈闭环，覆盖约 6000 名用户；独立完成译文审校 Agent、LLM 可靠性评测和两款小红书小工具。熟练使用 Codex 进行 <span class="nowrap-token">AI Coding</span>，能够将模型能力、业务规则与人工复核机制转化为可运行原型。',
     direction: '<strong class="direction-label">职业方向</strong>希望继续从事 AI 产品相关工作，在真实业务场景中设计可控、可验证、可落地的 AI 产品方案。',
