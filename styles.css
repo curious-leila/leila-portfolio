@@ -2846,8 +2846,8 @@ html[data-track="pm"] .skills-grid>div{min-height:100%}
 .skills-grid li{padding-left:12px;font-size:14px!important;line-height:2}
 .skills-grid li::before{left:0;width:6px;height:6px}
 @media(min-width:761px){
-  .skills-grid{grid-auto-rows:1fr;align-items:stretch}
-  .skills-grid>div{height:100%}
+  .skills-grid{grid-auto-rows:auto;align-items:start}
+  .skills-grid>div{height:auto}
 }
 @media(max-width:600px){
   .skills-grid h3{font-size:15px!important}
