@@ -2689,7 +2689,6 @@ nav a:hover,nav a[aria-current="location"]:hover,.nav-dropdown-trigger:hover,.na
 .hero .profile-item .pf-line{white-space:nowrap}
 /* AI 实习信息较长：允许它在卡片内部换行，避免撑破右栏后被外层裁切。 */
 html[data-track="ai"] .hero .profile-item{min-width:0}
-html[data-track="ai"] .hero .profile-item .pf-line{white-space:normal;text-wrap:balance}
 @media(max-width:760px){
   .hero .profile-item h2{font-size:16px}
   .hero .profile-item p{font-size:14px!important}
@@ -2765,6 +2764,25 @@ nav a,.nav-dropdown-trigger{font-size:16px!important}
 @media(min-width:1101px){
   .hero .hero-copy{transform:translate(clamp(0px, calc(32vw - 350px), 110px), 50px)}
   .hero .profile-card{transform:translateX(-100px)}
+}
+
+/* AI 首屏右侧信息卡：桌面端为最长一行预留宽度，避免同一条经历被拆成两行。 */
+@media(min-width:900px){
+  html[data-track="ai"] .hero .profile-card{
+    width:400px;
+    max-width:none;
+    transform:translateX(-40px);
+  }
+  html[data-track="ai"] .hero .profile-item .pf-line{
+    white-space:nowrap;
+    text-wrap:nowrap;
+  }
+}
+@media(max-width:899px){
+  html[data-track="ai"] .hero .profile-item .pf-line{
+    white-space:normal;
+    text-wrap:normal;
+  }
 }
 .platform-data-stack{
   grid-template-columns:repeat(2,minmax(0,1fr));
