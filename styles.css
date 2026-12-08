@@ -2687,6 +2687,9 @@ nav a:hover,nav a[aria-current="location"]:hover,.nav-dropdown-trigger:hover,.na
 .hero .profile-item h2{font-size:17px}
 .hero .profile-item p{font-size:15px!important}
 .hero .profile-item .pf-line{white-space:nowrap}
+/* AI 实习信息较长：允许它在卡片内部换行，避免撑破右栏后被外层裁切。 */
+html[data-track="ai"] .hero .profile-item{min-width:0}
+html[data-track="ai"] .hero .profile-item .pf-line{white-space:normal;text-wrap:balance}
 @media(max-width:760px){
   .hero .profile-item h2{font-size:16px}
   .hero .profile-item p{font-size:14px!important}
