@@ -1938,6 +1938,7 @@ footer{background:transparent!important;border-top-color:#ffffff8c!important}
 /* 小红书卡片：突出两款工具名称，正文仍保持统一字重。 */
 .work-item-title{font-weight:700!important;color:inherit}
 .work-item-title::after{content:"：";margin-right:2px}
+.liqingzhao-points{list-style:circle outside;padding-inline-start:1.35em;margin:6px 0 0}
 
 /* 小红书卡片：平台数据图纵向排列并居中，完整显示两张图 */
 .data-label{margin-top:32px}

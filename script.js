@@ -8,8 +8,14 @@ const TRACK_CONTENT = {
     about: '具备 To C AI产品实习与从 0 到 1 产品上线经验，在工作场景深入使用AI；能够梳理用户路径、跨系统状态与异常规则，并通过交互原型验证方案。独立完成两款小红书互动产品上线，分别获得3700+、1900+人使用，熟练使用 Codex 进行 <span class="nowrap-token">AI Coding</span>，兼具产品策划、用户体验设计与快速原型能力。',
     direction: '<strong class="direction-label">职业方向</strong>希望继续从事 AI 产品相关工作，在真实业务场景中设计可控、可验证、可落地的 AI 产品方案。',
     experienceRole: 'AI产品经理实习生',
-    experienceSummary: '围绕直播间AI应用与用户洞察场景，参与AI总结方案、Prompt策略及结构化输出设计，推动大模型能力融入业务流程，提升用户需求洞察与运营效率。',
+    experienceSummary: '参与直播间用户画像 AI 总结、学分商城售后能力接入及 APP 站内触达优化，重点负责提示词Prompt 设计、配置与结构化输出设计，以提升用户服务与转化效果。',
     experienceOrder: ['ai-summary', 'aftersales', 'engagement'],
+    experienceDetails: {
+      aftersalesFirst: '<strong>售后接入方案设计：</strong>针对学分商城缺乏用户自主售后能力的问题，梳理实物商品售后规则及 C 端售后申请、审核处理、状态流转与异常场景，输出含 C 端售后状态展示与 B 端售后状态展示的售后能力接入方案，覆盖 <strong>3 类售后能力、4 类订单场景</strong>，完成 <strong>10 个核心场景页面</strong>的可交互原型；将组件样式、状态操作及异常反馈规范固化为可复用 Skill。',
+      aftersalesSecond: '<strong>状态映射表梳理：</strong>梳理业务边界、状态口径与流转规则，建立覆盖 <strong>8 个字段、32 条映射关系、17 种售后结果</strong>的字段映射表。',
+      engagementTitle: 'APP 站内触达优化',
+      engagementFirst: '<strong>用户分层与数据分析：</strong>基于课程类型、会员等级和学习深度拆解用户行为，梳理学习路径漏斗，识别首页触达率超 <strong>92%</strong>、实际学习页触达率仅 <strong>14.4%–24.8%</strong> 的路径断点，提出首页弹窗、任务卡片及学习入口前置的优化方案。'
+    },
     projectOrder: ['agent', 'eval', 'xhs', 'literature'],
     skillOrder: ['ai', 'product', 'prototype', 'data'],
     productSkill: {
@@ -45,7 +51,7 @@ const TRACK_CONTENT = {
     xhsDescription: '独立完成 2 款小红书小工具的需求拆解、交互设计与开发上线，分别超3000+与1900+人使用，获得真实用户使用验证。',
     contact: '求职方向：AI 产品经理。欢迎通过邮件联系。',
     footer: 'Leila · AI 产品作品集',
-    resumeHref: './assets/AI产品-汤嘉懿-中国海洋大学985-27届硕.pdf?v=20261204-01',
+    resumeHref: './assets/AI产品-汤嘉懿-中国海洋大学985-27届硕.pdf?v=20261209-01',
     resumeDownload: 'AI产品-汤嘉懿-中国海洋大学985-27届硕.pdf'
   },
   pm: {
@@ -57,8 +63,14 @@ const TRACK_CONTENT = {
     about: '具备 To C 产品实习与从 0 到 1 产品上线经验，围绕学分商城售后、APP 站内触达和直播间 AI 总结参与需求拆解与方案设计；能够梳理用户路径、跨系统状态与异常规则，并通过交互原型验证方案。独立完成两款小红书互动产品上线，分别获得3700+、1900+人使用，熟练使用 Codex 进行 <span class="nowrap-token">AI Coding</span>，兼具产品策划、用户体验设计与快速原型能力。',
     direction: '<strong class="direction-label">职业方向</strong>希望继续从事产品经理相关工作，将复杂业务流程转化为清晰、可落地的产品方案。',
     experienceRole: '产品经理实习生',
-    experienceSummary: '围绕商城售后与APP学习转化场景，参与复杂业务流程梳理、用户行为分析及交互方案设计，推动业务问题转化为可落地的产品方案。',
+    experienceSummary: '参与学分商城售后能力接入、APP 站内用户分层触达及直播间用户画像 AI 总结，梳理业务规则、状态映射与学习路径，输出产品及交互方案。',
     experienceOrder: ['aftersales', 'engagement', 'ai-summary'],
+    experienceDetails: {
+      aftersalesFirst: '<strong>售后接入方案设计：</strong>针对学分商城缺乏用户自主售后能力、月均约 <strong>110 单</strong>依赖人工处理的问题，梳理实物商品售后规则及 C 端售后申请、审核处理、状态流转与异常场景，输出含 C 端售后状态展示与 B 端售后状态展示的售后能力接入方案，覆盖 <strong>3 类售后能力、4 类订单场景</strong>，完成 <strong>10 个核心场景页面</strong>的可交互原型；将组件样式、状态操作及异常反馈规范固化为可复用 Skill。',
+      aftersalesSecond: '<strong>状态映射表梳理：</strong>梳理业务边界、状态口径与流转规则，基于售后进度与结果自定义售后状态字段，建立覆盖 <strong>8 个字段、32 条映射关系、17 种售后结果</strong>的字段映射表。',
+      engagementTitle: 'APP 站内用户分层触达策略设计',
+      engagementFirst: '<strong>用户分层与触达策略：</strong>基于课程类型、会员等级和学习深度拆解用户行为，识别用户需求分化，参与制定“新手兴趣引导—中阶精准推荐—高阶履约与复购”的分层触达策略，明确不同人群的推荐内容。'
+    },
     projectOrder: ['xhs', 'agent', 'eval', 'literature'],
     skillOrder: ['product', 'prototype', 'data', 'ai'],
     productSkill: {
@@ -94,8 +106,8 @@ const TRACK_CONTENT = {
     xhsDescription: '独立完成 2 款小红书互动产品的用户需求拆解、产品方案、交互流程、前端页面实现与开发上线，分别获3700+与1900+人使用，获得真实用户使用验证。',
     contact: '求职方向：产品经理。欢迎通过邮件联系。',
     footer: 'Leila · 产品经理作品集',
-    resumeHref: './assets/resume-product-manager.pdf?v=20261202-06',
-    resumeDownload: '产品经理-汤嘉懿-中国海洋大学985-27届硕.pdf'
+    resumeHref: './assets/产品-汤嘉懿-中国海洋大学985-27届硕.pdf?v=20261209-01',
+    resumeDownload: '产品-汤嘉懿-中国海洋大学985-27届硕.pdf'
   }
 };
 
@@ -145,6 +157,16 @@ function applyPortfolioTrack() {
   setText('experience-role', content.experienceRole);
   setText('experience-summary', content.experienceSummary);
   reorderChildren('experience-modules', 'experience', content.experienceOrder);
+  const aftersalesItems = document.querySelectorAll('[data-experience="aftersales"] .work-list li');
+  if (aftersalesItems[0]) aftersalesItems[0].innerHTML = content.experienceDetails.aftersalesFirst;
+  if (aftersalesItems[1]) aftersalesItems[1].innerHTML = content.experienceDetails.aftersalesSecond;
+  const engagement = document.querySelector('[data-experience="engagement"]');
+  if (engagement) {
+    const heading = engagement.querySelector('h5');
+    const firstItem = engagement.querySelector('.work-list li');
+    if (heading) heading.dataset.title = content.experienceDetails.engagementTitle;
+    if (firstItem) firstItem.innerHTML = content.experienceDetails.engagementFirst;
+  }
   reorderChildren('portfolio-projects', 'project', content.projectOrder);
   reorderChildren('skills-grid', 'skill', content.skillOrder);
 
